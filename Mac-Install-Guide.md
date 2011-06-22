@@ -10,7 +10,7 @@ _Note:_ Due to a limitation in SDL, Rubygame does not work on JRuby on Macs, sor
 
 ### Installing Xcode
 
-Rubygame does not need to be compiled anymore (since version 2.6), but you will need to install the Xcode development tools in order to install the dependencies with Fink or Darwinports, as well as to compile rsdl.
+Rubygame does not need to be compiled anymore (since version 2.6), but you will need to install the Xcode development tools in order to install the dependencies with Fink, Darwinports, or Homebrew, as well as to compile rsdl.
 
 You can find Xcode on your Mac OS X installation disc. Or, you can download Xcode online. You must first [register as a Mac developer](http://developer.apple.com/programs/register/) (it's free) to download.
 
@@ -19,7 +19,17 @@ You can find Xcode on your Mac OS X installation disc. Or, you can download Xcod
 
 ### Installing dependencies...
 
-You have two options for installing the software libraries that Rubygame depends on: Fink or Darwinports. Which option you choose is just a matter of preference.
+You have three options for installing the software libraries that Rubygame depends on: Homebrew, Fink, or Darwinports. Which option you choose is just a matter of preference. The end results will be more-or-less the same.
+
+(Actually there is a fourth option: manually compiling each library from the source code. That is much more difficult, so it's not covered here.)
+
+#### ...with [Homebrew](http://mxcl.github.com/homebrew/)
+
+1. [Install Homebrew](https://github.com/mxcl/homebrew/wiki/installation/).
+2. Install SDL: `sudo brew install sdl`
+3. (Optional, but _highly_ recommended:) Install the SDL companion libraries: <pre>sudo brew install sdl_gfx sdl_image sdl_mixer sdl_ttf</pre> 
+
+Thanks to Nonesuchplace for these instructions.
 
 #### ...with [Fink](http://www.finkproject.org/)
 
