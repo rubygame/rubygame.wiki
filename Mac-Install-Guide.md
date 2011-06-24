@@ -6,11 +6,9 @@ If you have an Intel Mac (any Mac from 2007 or newer) and are using the default 
 
 If you have a PowerPC Mac (older than 2007) or are using a non-default version of Ruby, you will need to compile Rubygame's dependencies yourself, or ask nicely in the [forums](http://rubygame.org/forums/) or [#rubygame IRC channel](irc://chat.freenode.net/%23rubygame) for someone to do it for you.
 
-_Note:_ Due to a limitation in SDL, Rubygame does not work on JRuby on Macs, sorry.
-
 ### Installing Xcode
 
-Rubygame does not need to be compiled anymore (since version 2.6), but you will need to install the Xcode development tools in order to install the dependencies with Fink, Darwinports, or Homebrew, as well as to compile rsdl.
+Rubygame does not need to be compiled anymore (since version 2.6), but you will need to install the Xcode development tools in order to install the dependencies with Fink, Darwinports, or Homebrew.
 
 You can find Xcode on your Mac OS X installation disc. Or, you can download Xcode online. You must first [register as a Mac developer](http://developer.apple.com/programs/register/) (it's free) to download.
 
@@ -49,15 +47,6 @@ Thanks to Matt Crinklaw for these instructions.
 
 Thanks to Raffael Mancini (sepisultrum) for these instructions.
 
-### Installing rsdl
-
-In order to use Rubygame applications on Mac OS X, you must use a special wrapper for the Ruby interpreter, called rsdl.
-
-1. [Get rsdl](http://github.com/knu/rsdl).
-2. From within the rsdl directory: <pre>ruby ./configure.rb
-make
-sudo cp rsdl /usr/local/bin/</pre>
-
 ### Installing Rubygame
 
 The simplest way to install Rubygame is: `gem install rubygame`
@@ -68,6 +57,6 @@ Or you can [download the source from Github](http://github.com/jacius/rubygame/)
 
 If all went well, you can now run Rubygame applications like so: 
 
-    rsdl a_rubygame_app.rb
+    ruby a_rubygame_app.rb
 
 If something bad happened along the way, you can ask for help in the [forums](http://rubygame.org/forums/). Be sure to include plenty of details and paste any error messages that occur (plus some of the text right before the error messages).
