@@ -25,7 +25,7 @@ The simplest way to install Rubygame is: `gem install rubygame`
 
 **Note:** There is a known issue with Ruby-FFI version 0.6 on Windows. If you experience any problem installing Ruby-FFI, please install an earlier version with `gem install ffi --version "<0.6"`. Then try again to install Rubygame with `gem install rubygame`.
 
-Or you can [download the source from Github](http://github.com/jacius/rubygame/) and follow the installation instructions in README.
+Or you can [download the source from Github](http://github.com/rubygame/rubygame/) and follow the installation instructions in README.
 
 ## Conclusion
 
