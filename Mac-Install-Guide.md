@@ -51,7 +51,7 @@ Thanks to Raffael Mancini (sepisultrum) for these instructions.
 
 The simplest way to install Rubygame is: `gem install rubygame`
 
-Or you can [download the source from Github](http://github.com/jacius/rubygame/) and follow the installation instructions in README.
+Or you can [download the source from Github](http://github.com/rubygame/rubygame/) and follow the installation instructions in README.
 
 ### Running an application
 
