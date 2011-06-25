@@ -11,3 +11,7 @@
 * [API Documentation](http://rubygame.org/docs/rdoc/current/)
 * [[Code Samples]]
 * ["Making Games With Ruby Videos" - Man With Code](http://manwithcode.com/making-games-with-ruby) ([Text Version](http://devel.manwithcode.com/making-games-with-ruby.html))
+
+## Other Stuff
+
+* [[Contributing Code]]
