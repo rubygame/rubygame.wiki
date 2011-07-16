@@ -14,4 +14,5 @@
 
 ## Other Stuff
 
+* [[Showcase]]: User-created software that uses Rubygame.
 * [[Contributing Code]]
