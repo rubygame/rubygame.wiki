@@ -38,9 +38,9 @@ Thanks to Nonesuchplace for these instructions.
 
 Thanks to Matt Crinklaw for these instructions.
 
-#### ...with [Darwinports](http://darwinports.com/)
+#### ...with [Macports](http://macports.org/)
 
-1. [Install Darwinports](http://darwinports.com/download/) (you must register first).
+1. [Install Macports](http://www.macports.org/install.php).
 2. Open a new terminal (can be found in /Applications/Utilities).
 3. Install SDL: `sudo port install libsdl`
 4. (Optional, but _highly_ recommended:) Install the SDL companion libraries: <pre>sudo port install libsdl_gfx libsdl_image libsdl_mixer libsdl_ttf</pre>
