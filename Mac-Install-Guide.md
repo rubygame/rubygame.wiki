@@ -24,8 +24,8 @@ You have three options for installing the software libraries that Rubygame depen
 #### ...with [Homebrew](http://mxcl.github.com/homebrew/)
 
 1. [Install Homebrew](https://github.com/mxcl/homebrew/wiki/installation/).
-2. Install SDL: `rew install sdl`
-3. (Optional, but _highly_ recommended:) Install the SDL companion libraries: <pre>sudo brew install sdl_gfx sdl_image sdl_mixer sdl_ttf</pre> 
+2. Install SDL: `brew install sdl`
+3. (Optional, but _highly_ recommended:) Install the SDL companion libraries: <pre>brew install sdl_gfx sdl_image sdl_mixer sdl_ttf</pre> 
 
 Thanks to Nonesuchplace for these instructions.
 
