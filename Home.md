@@ -1,4 +1,6 @@
-## 🚨 Rubygame is no longer maintained &mdash; use [Gosu](https://www.libgosu.org/) instead 🚨
+## 🚨 Rubygame is no longer maintained 🚨
+
+* **Use [Gosu](https://www.libgosu.org/) instead.**
 
 ## Installing Rubygame
 
