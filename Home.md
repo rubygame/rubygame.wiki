@@ -1,3 +1,5 @@
+## 🚨 Rubygame is no longer maintained &mdash; use [Gosu](https://www.libgosu.org/) instead 🚨
+
 ## Installing Rubygame
 
 * [[Linux Install Guide]]
@@ -8,7 +10,7 @@
 ## Guides and Tutorials
 
 * [Getting Started With Rubygame](https://github.com/rubygame/rubygame/blob/next/doc/getting_started.rdoc)
-* [API Documentation](http://rubygame.org/docs/rdoc/current/)
+* [API Documentation](http://www.rubydoc.info/gems/rubygame)
 * [[Code Samples]]
 * ["Making Games With Ruby Videos" - Man With Code](http://manwithcode.com/making-games-with-ruby) ([Text Version](http://devel.manwithcode.com/making-games-with-ruby.html))
 
